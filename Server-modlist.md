@@ -10,6 +10,7 @@ NoChatReports<p>
 SimpleDiscordLink<p>
 Vivecraft<p>
 SimpleVoiceChat<p>
+Emotecraft<p>
 ## Datapacks
 Afk Display<p>
 Anti Enderman Grief <p>
